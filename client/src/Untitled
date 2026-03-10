@@ -1,0 +1,33 @@
+function Navbar() {
+  return (
+    <nav
+      style={{
+        background: "#5a3a22",
+        color: "white",
+        padding: "15px 40px",
+        display: "flex",
+        justifyContent: "space-between",
+        alignItems: "center",
+      }}
+    >
+      <h2>La Esquina del Sabor</h2>
+
+      <div style={{ display: "flex", gap: "20px" }}>
+        <a href="#" style={{ color: "white", textDecoration: "none" }}>
+          Inicio
+        </a>
+        <a href="#" style={{ color: "white", textDecoration: "none" }}>
+          Productos
+        </a>
+        <a href="#" style={{ color: "white", textDecoration: "none" }}>
+          Combos
+        </a>
+        <a href="#" style={{ color: "white", textDecoration: "none" }}>
+          Contacto
+        </a>
+      </div>
+    </nav>
+  );
+}
+
+export default Navbar;
